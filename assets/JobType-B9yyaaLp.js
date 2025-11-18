@@ -1,0 +1,1 @@
+var r=(E=>(E.util="유틸",E.cost="가성비",E.party="파티",E.live="생존",E.level="난이도",E.atk="공격력",E))(r||{}),I=(E=>(E.BEST_VALUE="가성비",E.HIGH_POINT="고점",E.RECOMMEND="추천",E.ESSENTIAL="필수",E.ALTERNATIVE="대체",E.VERSATILITY="범용",E))(I||{});export{r as J,I as a};

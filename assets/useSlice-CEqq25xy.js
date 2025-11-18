@@ -1,0 +1,1 @@
+import{i as c,z as r}from"./index-C4jJRw5p.js";function f(e,t){const u=r(),s=i(e);return[s,n=>{const o=typeof n=="function"?n(s):n;u(t(o))}]}function i(e){const[t,u]=e.split(".",2);return c(s=>s[t][u])}function p(e){return c(t=>t[e])}export{i as a,p as b,f as u};

@@ -1,0 +1,1 @@
+import{j as t,R as e}from"./@react-vendor-cxLAw461.js";import{d as i,e as a}from"./index-C4jJRw5p.js";import{S as s}from"./Stack-DIhTBZxR.js";import{D as p}from"./Divider-YIcuVkY2.js";import"./dividerClasses-CrcV-v0B.js";e.Fragment,e.Fragment,e.Fragment;const c=()=>{const{move:n}=i();return a(),t.jsx(s,{divider:t.jsx(p,{}),className:"app-top"})};export{c as default};

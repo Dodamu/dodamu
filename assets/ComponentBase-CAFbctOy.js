@@ -1,0 +1,1 @@
+import{R as e}from"./@react-vendor-cxLAw461.js";class r extends e.Component{addProps={};get customProps(){return{}}get customChildren(){return[]}render(){return e.createElement(this.element,{...this.overProps,...this.props,...this.addProps,...this.customProps},...this.customChildren)}}export{r as C};

@@ -1,0 +1,1 @@
+import{j as s}from"./@react-vendor-cxLAw461.js";import{r as m,B as a}from"./index-C4jJRw5p.js";const o=e=>{const t=m();return s.jsxs(a,{component:e.component,display:"flex",alignItems:"center",sx:{"& > img":{objectFit:"scale-down",marginRight:t.spacing(.5)}},children:[s.jsx("img",{className:"font-size-image not-user-select",src:e.image,alt:""}),e.label]})};export{o as I};

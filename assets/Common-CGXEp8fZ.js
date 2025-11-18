@@ -1,0 +1,1 @@
+import"./@react-vendor-cxLAw461.js";function m(r){const t=r.target;let e=t.valueAsNumber;if(isNaN(e))return;const{min:u,max:a}=t;return u!=null&&!u.isEmpty()&&(e=Math.max(e,Number(u))),a!=null&&!a.isEmpty()&&(e=Math.min(e,Number(a))),e}function l(r,t){for(const e of Object.keys(r))Object.prototype.hasOwnProperty.call(t,e)&&t[e]!=null&&(r[e]=t[e]);return r}export{m as g,l as m};

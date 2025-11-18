@@ -1,0 +1,1 @@
+import{j as t}from"./@react-vendor-cxLAw461.js";import{u as o,A as e,H as r,N as a,a as u,b as n,c as i}from"./index-C4jJRw5p.js";const f=()=>{const s=o();if(s instanceof e){if(s.status===r.Unauthorized)return t.jsx(a,{to:"/login"});if(s.status===r.Forbidden)return t.jsx(u,{});if(s.status===r.NotFound)return t.jsx(n,{})}return t.jsx(i,{})};export{f as default};

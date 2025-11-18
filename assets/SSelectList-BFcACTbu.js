@@ -1,0 +1,1 @@
+import{j as s}from"./@react-vendor-cxLAw461.js";import{S as t}from"./SSelectRecord-CvBgq_pS.js";import{M as o}from"./MenuItem-hJJ5OkvS.js";class i extends t{renderItem(){const{render:r=e=>e}=this.props;return this.props.items.map(e=>s.jsx(o,{value:e,children:r(e)},e.toString()))}}export{i as S};
