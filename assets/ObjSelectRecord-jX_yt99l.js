@@ -1,0 +1,1 @@
+import{j as s}from"./@react-vendor-cxLAw461.js";import{O as m}from"./ObjSelectBase-BPyIRiD2.js";import{M as o}from"./MenuItem-hJJ5OkvS.js";class j extends m{renderItems(r){return Object.entries(r).map(([e,t])=>s.jsx(o,{value:e,children:t},e))}}export{j as O};

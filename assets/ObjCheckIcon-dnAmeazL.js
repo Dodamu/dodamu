@@ -1,0 +1,1 @@
+import{O as e}from"./ObjBase-8RHJIYlx.js";import{I as t}from"./index-C4jJRw5p.js";class l extends e{element=t;overProps={size:"small"};get customProps(){const{on:o,off:s}=this.props;return{children:this.value?o:s,onClick:this.onClick}}onClick=()=>{this.value=!this.value}}export{l as O};

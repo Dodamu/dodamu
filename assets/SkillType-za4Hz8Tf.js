@@ -1,0 +1,1 @@
+var n=(s=>(s.weapon="무기",s.buff="강화",s.assist="보조",s.book="스킬북",s.produce="생활",s))(n||{});const c={consec:"연속공격",save:"충전",swift:"신속",smite:"강타",mind:"심안",tenac:"집념",invinc:"무적",blood:"흡혈",tough:"강인",reflec:"반사"};export{n as S,c as a};

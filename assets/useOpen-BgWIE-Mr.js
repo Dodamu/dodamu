@@ -1,0 +1,1 @@
+import{r as o}from"./@react-vendor-cxLAw461.js";function p(){const[e,t]=o.useState(!1),s=()=>{e||(history.pushState(null,"",location.href),t(!0))},r=()=>{e&&(history.back(),t(!1))};return o.useEffect(()=>{const n=()=>{e&&t(!1)};return window.addEventListener("popstate",n),()=>window.removeEventListener("popstate",n)},[e]),{open:e,setOpen:t,onOpen:s,onClose:r}}export{p as u};

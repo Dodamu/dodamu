@@ -1,0 +1,1 @@
+import{j as s}from"./@react-vendor-cxLAw461.js";import{e as a}from"./index-C4jJRw5p.js";import{B as e}from"./Button-BOIb_qCX.js";const m=({fullWidth:o,type:t})=>{const r=a();return s.jsxs(e,{fullWidth:o,variant:"outlined",onClick:()=>r(t),children:[t==="create"&&"생성",t==="edit"&&"수정"]})};export{m as A};

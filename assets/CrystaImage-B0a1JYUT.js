@@ -1,0 +1,1 @@
+import{j as t}from"./@react-vendor-cxLAw461.js";import{C as e}from"./@crysta-vendor-KLzOdIJD.js";const o=a=>{const s=a.kind.toLowerCase();return t.jsx("img",{alt:s,className:"font-size-image",src:e[a.power?"p_"+s:s]},s)};export{o as C};

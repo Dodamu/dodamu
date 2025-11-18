@@ -1,0 +1,1 @@
+import{r as n}from"./@react-vendor-cxLAw461.js";import{g as c,bn as m}from"./index-C4jJRw5p.js";const d=(r,a)=>{const e=c()??{},o=n.useState(()=>{let t=e;for(const s of r.split("."))t=t?.[s];return m(a,t)});return{...e,state:o}};export{d as u};

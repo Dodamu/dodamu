@@ -1,0 +1,1 @@
+import{e as r,ac as a,ad as o}from"./index-C4jJRw5p.js";import{j as n}from"./@react-vendor-cxLAw461.js";import{B as i}from"./Button-BOIb_qCX.js";const m=(e,t="..")=>{const s=r();return()=>{a.delete(e).then(()=>{t!=null&&s(t),o.success("삭제 성공")}).catch(()=>{o.error("삭제 실패")})}},p=e=>n.jsx(i,{variant:"outlined",color:"error",onClick:e.onClick,children:"삭제"});export{p as D,m as u};
